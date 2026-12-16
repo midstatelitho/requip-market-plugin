@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "requip-market",
+  "version": "1.0.0",
+  "description": "Search used production machinery, compare asking prices and find equipment manuals on Requip Market.",
+  "author": {
+    "name": "Requip Market",
+    "email": "support@requipmarket.com",
+    "url": "https://requipmarket.com"
+  },
+  "homepage": "https://requipmarket.com",
+  "keywords": [
+    "used machinery",
+    "equipment",
+    "manufacturing",
+    "print finishing",
+    "CNC",
+    "packaging"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "requip-market": {
+      "type": "streamable-http",
+      "url": "https://requipmarket.com/api/agents/v1/mcp"
+    }
+  }
+}
