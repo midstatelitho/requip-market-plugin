@@ -32,3 +32,7 @@ For Claude Code, run `claude mcp add --transport http requip-directory https://r
 The directory sends tool arguments such as keywords, makes, models and public IDs to Requip Market. Keep private contact and payment details out of searches. All tools are read-only. They have no access to private messages or accounts. Asking prices do not establish realized sale prices. Open a listing to inquire or [start a seller listing](https://requipmarket.com/sell) on the website.
 
 [API guide](https://requipmarket.com/for-agents) · [Support](https://requipmarket.com/contact) · [Privacy](https://requipmarket.com/privacy) · [Terms](https://requipmarket.com/terms)
+
+## License
+
+The plugin files in this repository are available under the [MIT License](LICENSE). The license does not cover the hosted service or catalog data.
