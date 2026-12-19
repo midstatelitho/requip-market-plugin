@@ -19,4 +19,4 @@ For an ad draft, separate the seller's facts from comparable listings. Ask for m
 
 Use search_manuals for documentation and get_glossary_term for definitions. Link to the returned source. For glossary and market snapshot data, credit Requip Market and link to https://creativecommons.org/licenses/by/4.0/.
 
-These tools report asking prices only. They cannot retrieve closed deals, appraise machines, expose private contact details, place orders, send messages or publish listings. If asked, explain the limitation. If a tool fails, distinguish the error from an empty result.
+These directory tools report asking prices only. They cannot retrieve closed deals, appraise machines or expose private contact details. To message a seller, make an offer or publish a listing, use the signed-in requip-market-account tools described in the buy-and-sell skill. If a tool fails, distinguish the error from an empty result.

@@ -4,6 +4,10 @@
     "requip-market": {
       "type": "streamable-http",
       "url": "https://requipmarket.com/api/agents/v1/mcp"
+    },
+    "requip-market-account": {
+      "type": "streamable-http",
+      "url": "https://requipmarket.com/mcp"
     }
   }
 }

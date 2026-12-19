@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "requip-market",
-  "version": "1.0.2",
-  "description": "Search used production machinery, compare asking prices and find equipment manuals on Requip Market.",
+  "version": "1.1.0",
+  "description": "Search used production machinery, compare asking prices, find manuals, and buy or sell machines on Requip Market for a signed-in member.",
   "author": {
     "name": "Requip Market",
     "email": "support@requipmarket.com",
